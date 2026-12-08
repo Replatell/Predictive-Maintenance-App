@@ -1,0 +1,5 @@
+.env
+secret.key
+bot.db
+bot.log
+__pycache__/

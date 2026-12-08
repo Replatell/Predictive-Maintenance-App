@@ -1,0 +1,6 @@
+**/.env
+**/secret.key
+**/bot.db
+**/bot.log
+**/__pycache__/
+*.py[cod]
